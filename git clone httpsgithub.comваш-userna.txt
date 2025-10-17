@@ -1,0 +1,2 @@
+git clone https://github.com/ваш-username/Hello-World.git
+cd Hello-World 
